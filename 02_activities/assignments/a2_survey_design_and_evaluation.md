@@ -21,7 +21,7 @@ Select one of the scenarios below and design a survey to meet the need(s) outlin
 
 For the **Canadian General Social Survey on Giving, Volunteering, and Participating, 2018 (cycle 33)**, conducted by Statistics Canada find any and all available documentation for the data gathered and identify and describe the survey features indicated below.
 
-1. Sample type
+1. Sample type : 
 2. Sample size
 3. Target population
 4. Sampling frame
@@ -40,39 +40,63 @@ For the **Canadian General Social Survey on Giving, Volunteering, and Participat
 
 ## Part A - Survey Design: 
 
-The number of your chosen topic: `#`
+The number of your chosen topic: `1`
 
 Describe the purpose of your survey:
-```
-write your answer here...
-```
+The purpose of my survey is to understand the factors contributing to high turnover among entry and lower level employees at XYZ company. The survey aims to assess employee satisfaction, workplace experiences, and perceived opportunities for growth in order to identify areas for improvement. Findings will inform policy and organizational changes to improve retention and employee well-being.
 
 Describe your target population, sampling frame, sampling units, and observational units:
-```
-write your answer here...
-```
+Target Population is all the current entry and lower level employees at XYZ company, across all departments.
+Sampling frame is XYZ company’s internal human resources employee database, containing all active employees classified as 
+entry- or lower-level staff.
+Observational units are the individual employees
+Sampling strategy: a sample of convinience strategy will be used where the survey is distributed through internal communication platforms, and  annonymous participation is open to all eligible employees who choose to respond. This method is selected due to time constraints and the need for rapid feedback to address ongoing turnover issues.
 
 Your 5-10 question survey:
 ```
-1. write your question here...
-2. write your question here...
-3. write your question here...
-4. write your question here...
-5. write your question here...
-6. write your question here... (optional)
-7. write your question here... (optional)
-8. write your question here... (optional)
-9. write your question here... (optional)
-10. write your question here... (optional)
+1. How satisfied are you with your current role at the company? (5 point likert scale from very satisfied to very dissatisfied)
+2. How manageable is your current workload? (5 point likert scale from very Managable to very un manageable)
+3. To what extent do you feel supported by your direct manager? (4 point likert scale from not at all to I feel very supported)
+4. How satisfied are you with your compensation relative to your responsibilities? (5 point likert scale from very satisfied to very dissatisfied)
+5. How satisfied are you with your benefits relative to your responsibilities? (5 point likert scale from very satisfied to very dissatisfied)
+6. Do you think you have clear opportunities for growth or advancement within XYZ company? (Yes or No)
+7.How would you describe the overall workplace culture in your department? (5 point likert scale from very negative to very positive)
+8. Have you considered leaving the company within the past six months? (YES OR NO)
+9. What factor(s) most influences your decision to stay or leave? __________
+10.What changes would most improve your job satisfaction? ___________
 ```
 
 ## Part B - Survey Evaluation:
 
 Identify and describe survey features:
 
-```
-write your answer here
-```
+1. Sample type: stratified sampling with 2 stage sampling design
+2. Sample size: A field sample of approximatively 50,000 units was used. About 40,000 invitation letters to the electronic questionnaire were sent to selected households across Canada. A completion of 24,000 questionnaires was expected.
+3. Target population: all persons 15 years of age and older living in the ten provinces of Canada. It excludes full-time (residing for more than six months) residents of institutions.
+4. Sampling frame : they integrated multiple address and telephone sources (including landline and cell phone listings) to ensure households across provinces are represented and to include “cell phone only” respondents. This frame supports drawing a probability sample of eligible households.
+5. Survey mode(s) : Telephone interviews and Online Web questionnaire
+6. Timeline :  From September to December 2018.
+7. Response rate : the response rate for 2018  Giving, Volunteering and Participating was "Not available " according to page 13 on this document https://www150.statcan.gc.ca/n1/en/pub/89f0115x/89f0115x2019001-eng.pdf?st=VLdoCYYG. However, similar GSS cycles show response rates around 41.9% nationally.
+8. Weights : WGHT_PER a basic weighting factor for analysis at the person level was used. Estimation weights and Bootstrap weights were also created for the purpose of design-based variance estimation.
+9. Data processing : Processing used the SSPE set of generalized processing steps and utilities to allow subject matter and survey support staff to specify and run the processing of the survey in a timely fashion. The steps included Editing for consistency, CATI data capture program was used fof coding of responses to standardized categories, Validation checks were done by the head office and Confidentiality/anonymization for public use was also carried out.
+10. Cleaning and imputation: imputations were made using donor imputation selected through a score function. It was carried out in nine steps. The first step consisted of imputing personal income and family income. The next three steps involved imputing the formal volunteering variables in the master file. Steps five and six were imputing the informal volunteering variables in the master file. Finally, the last three steps involved imputing variables in the donation file and the solicitation methods in the master file.
+11. Sources of error : 
+Sampling error — due to drawing a sample rather than a census.
+Non-response error — when selected participants do not respond.
+Measurement error — misunderstanding of questions or misreporting.
+Processing error — errors introduced during coding and data entry.
+12. Limitations, known biases : 
+Potential response bias (e.g., volunteers may over-report participation)
+Mixed-mode effects (differences between online and telephone responses)
+Coverage limitations (excluded institutional residents)
+Changes in question wording and mode may affect comparability with past cycles especially because the 2018 GSS GVP offered an Internet option to survey respondents for the first time. 
+13. Link to documentation and any additional sources used 
+https://www23.statcan.gc.ca/imdb/p2SV.pl?Function=getSurvey&Id=796234,
+https://www150.statcan.gc.ca/n1/en/pub/89f0115x/89f0115x2019001-eng.pdf?st=VLdoCYYG,
+https://www23.statcan.gc.ca/imdb/p2SV.pl?Function=getMainChange&Id=143876
+https://www150.statcan.gc.ca/n1/daily-quotidien/210126/dq210126h-eng.htm?,
+https://www150.statcan.gc.ca/n1/en/catalogue/45250011.
+
 
 ## Rubric
 
